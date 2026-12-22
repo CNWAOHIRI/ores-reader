@@ -1,5 +1,11 @@
 # Ores Tech · Reader
 
+<!-- ores-discovery-v1 -->
+Ores Tech · Convert HTML into Markdown with links for research agents
+
+**Access** · Node.js module · [Agent instructions](SKILL.md) · [Ores Tech service catalog](https://github.com/CNWAOHIRI/ores-agent-pilot/blob/main/catalog.json)
+
+
 Convert HTML to Markdown and extract links. Use read from reader/live.mjs for public HTTPS pages.
 
 ## Local tests
