@@ -1,0 +1,17 @@
+{
+  "name": "ores-reader",
+  "author": "Ores Tech",
+  "description": "Convert HTML to Markdown and extract links. Use read from reader/live.mjs for public HTTPS pages.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./reader/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15",
+    "ipaddr.js": "^2.5.0",
+    "turndown": "^7.2.5"
+  }
+}
